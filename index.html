@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=BBH+Bogle&family=Geom:ital,wght@0,300..900;1,300..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Sekuya&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <h1>My Todo List</h1>
+    <form onsubmit="return false;"> <!--if the form is submitted, the page won't reload-->
+        <textarea placeholder="Enter todo ..." name="" id=""></textarea>
+        <button id="addBtn"><p>Add Todo</p></button>
+    </form>
+    <section>
+        <h4>Current Todos ...</h4>
+        <div class="todoContainer">
+            <!-- <div class="todo">
+                <p>This is the todo that I have to complete by the end of the day!</p>
+                <div class="btnContainer">
+                    <button class="iconBtn"><i class="fa-solid fa-pen-to-square"></i></button>
+                    <button class="iconBtn"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+            </div> -->
+        </div>
+    </section>
+</body>
+<script src="index.js"></script>
+</html>
